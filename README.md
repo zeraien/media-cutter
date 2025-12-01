@@ -1,4 +1,13 @@
+# What
+
 Cut away studio logos and split files that contain multiple episodes.
+
+# Why
+You know how your kids cartoons always have more than one episode in the same file, well, frell that.
+Also, I'm tired of the Netflix logo AND the studio logos in my kids cartoons, so I'm cutting that away.
+
+# Huh
+
 This is a very early work in progress but it basically goes through all files in the current dir
 and writes outputs in the "fixed" dir.
 The outputs will have the same names and the inputs but cut.
